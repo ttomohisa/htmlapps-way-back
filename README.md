@@ -38,6 +38,8 @@ Way Back requests your location only after you tap **Start location**. Current c
 
 ## Quick start
 
+Use **EN** or **JA** in the header to switch languages. Select the adjacent **?** to open Help and press Esc to close it.
+
 ### Use the web demo
 
 Open the [GitHub Pages demo](https://ttomohisa.github.io/htmlapps-way-back/) on a smartphone, tap **Start location**, and allow location access.
