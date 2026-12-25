@@ -2,6 +2,11 @@
 
 All notable changes to Way Back are documented here.
 
+## Unreleased
+
+- Place the version and app license in the desktop footer. Make version details, source and the license available offline in Help on phones and desktops.
+- Add a version-only copy action with a manual fallback when clipboard access is denied.
+
 ## [1.0.1] - 2026-10-09
 
 - Add the canonical favicon using the existing embedded icon without changing its design.
